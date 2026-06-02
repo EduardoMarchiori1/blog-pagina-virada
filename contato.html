@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato — Página Virada</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <a class="logo" href="index.html">Página <em>Virada</em></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="resenhas.html">Resenhas</a>
+      <a href="conceitos.html">Conceitos</a>
+      <a href="indicacoes.html">Indicações</a>
+      <a href="contato.html" class="active">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <div class="page-hero">
+      <span class="section-label">Fale conosco</span>
+      <h1 class="section-title" style="font-size: clamp(2.5rem, 5vw, 4rem);">Contato</h1>
+      <div class="section-divider"></div>
+      <p style="max-width:560px; color:var(--text-soft); font-family:'Lora',serif; font-style:italic; font-size:0.95rem; line-height:1.85;">
+        Tem uma indicação de livro, uma discordância com alguma resenha, ou simplesmente quer trocar uma ideia sobre leitura? Essa página existe para isso.
+      </p>
+    </div>
+
+    <section>
+      <div class="contact-grid">
+
+        <!-- FORM -->
+        <div>
+          <div class="form-group">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome" />
+          </div>
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="seu@email.com" />
+          </div>
+          <div class="form-group">
+            <label for="assunto">Assunto</label>
+            <input type="text" id="assunto" name="assunto" placeholder="Ex: Indicação de livro, dúvida, parceria..." />
+          </div>
+          <div class="form-group">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" placeholder="Escreva aqui..."></textarea>
+          </div>
+          <button class="btn btn-solid" type="submit" onclick="alert('Mensagem enviada! Responderei em breve.')">Enviar mensagem</button>
+        </div>
+
+        <!-- INFO -->
+        <div class="contact-info">
+          <span class="section-label">Sobre o autor</span>
+          <h2 class="section-title" style="font-size:1.8rem; margin-bottom:2rem;">Eduardo Marchiori Bindes</h2>
+
+          <p><strong>Blog:</strong> Página Virada</p>
+          <p><strong>Foco:</strong> Livros de negócios, desenvolvimento pessoal e não-ficção</p>
+          <p><strong>Localização:</strong> Vitória, Espírito Santo, Brasil</p>
+          <p style="margin-top:1.5rem;"><strong>E-mail:</strong> contato@paginavirada.com.br</p>
+          <p><strong>Instagram:</strong> @paginavirada</p>
+
+          <div style="margin-top:3rem; padding-top:2rem; border-top:1px solid var(--border);">
+            <p style="font-family:'Playfair Display',serif; font-style:italic; font-size:1.1rem; color:var(--amber-light); line-height:1.75;">
+              "Cada livro que indico aqui é um livro que mudou alguma coisa em mim — uma perspectiva, uma decisão, um hábito. Se mudar algo em você também, a página foi bem virada."
+            </p>
+          </div>
+
+          <div style="margin-top:3rem;">
+            <span class="section-label" style="display:flex; margin-bottom:1rem;">Explore o blog</span>
+            <div style="display:flex; gap:0.8rem; flex-wrap:wrap;">
+              <a href="resenhas.html" class="btn" style="padding:0.6rem 1.4rem; font-size:0.65rem;">Resenhas</a>
+              <a href="conceitos.html" class="btn" style="padding:0.6rem 1.4rem; font-size:0.65rem;">Conceitos</a>
+              <a href="indicacoes.html" class="btn" style="padding:0.6rem 1.4rem; font-size:0.65rem;">Indicações</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-logo">Página <em>Virada</em></div>
+    <p class="footer-copy">&copy; 2026 Página Virada · Eduardo Marchiori Bindes</p>
+    <nav class="footer-nav">
+      <a href="index.html">Home</a>
+      <a href="resenhas.html">Resenhas</a>
+      <a href="conceitos.html">Conceitos</a>
+      <a href="indicacoes.html">Indicações</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+  </footer>
+
+</body>
+</html>
